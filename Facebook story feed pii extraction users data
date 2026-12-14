@@ -1,0 +1,318 @@
+ 
+Support Inbox
+Welcome!
+The Support Inbox is your place to get updates about things that you've reported, check and reply to messages from the Help Team, and see important messages about your account.
+Help Center
+Search Help Center
+Community Standards
+Privacy  · Consumer Health Privacy  · Terms  · Advertising  · Ad Choices   · Cookies  · 
+Support message
+New  · Thursday, October 8, 2026 at 2:53 PM
+You replied
+*Title**__: Unauthorized PII Exfiltration via Facebook Ad-Linked External Form Integration
+#27803896522565660.
+Saturday, October 3, 2026 at 4:43 PM
+You replied
+StreamRat Android Trojan that can get near-complete device controlAnalytics helps us understand site use. Advertising measurement is optional. You can opt out of analytics anytime. Privacy policy
+Allow analytics + ads
+Analytics only
+Opt out of analytics
+Ad Status
+Home
+Blog
+Meta Ads Manager - September 22, 2026
+Incident Analysis
+Meta Ads Manager Issues September 22, 2026:
+What We Know So Far
+Meta's Ads Manager status page recorded nothing at all through the first half of September. At 20:33 UTC today - 4:33 PM on the US East Coast, the middle of the trading afternoon - it recorded an Ads Delivery disruption.
+September 22, 2026
+6 min read
+Meta Ads, Incident
+Status at publication: open
+Logged at: September 22, 2026, 20:33 UTC (4:33 PM ET / 3:33 PM CT / 1:33 PM PT)
+Service affected: Ads Delivery
+Severity: Medium disruptions
+Not affected: Ads Creation and Editing, Ads Reporting - both showing no known issues
+Resolution: none posted yet
+Written while the incident was open. For current state, check the live Meta Ads status page or Meta's own Ads Manager dashboard.
+What Meta has said
+One post, twenty-eight words, no scope:
+"We are aware of an issue that may be impacting ad delivery. Our engineering teams are aware and are actively looking to resolve the issue as quickly as possible."
+Meta Ads Manager status, Ads Delivery, posted 2026-09-22 20:33:17 UTC, tagged "Medium disruptions".
+Note what is missing, because it is missing every time: no affected regions, no share of accounts, no campaign types, no estimate. "May be impacting" is doing a lot of work. The only hard information in the post is the severity tag and the timestamp.
+On that tag - Meta's scale runs Low, Medium and High disruptions, and it describes Meta's view of the blast radius, not yours. A Medium incident that happens to catch your top-spending campaigns is a bad afternoon regardless of the label. Treat the tag as a signal that something real is broken, and your hourly data as the measurement.
+Timeline
+UTC ET PT Status
+2026-09-22 20:33 Sep 22, 4:33 PM Sep 22, 1:33 PM Medium disruptions - Ads Delivery
+pending pending pending Resolution not yet posted
+For reference, Meta's three most recent acknowledged Ads Delivery incidents each ran between roughly 1.5 and 2 hours from first post to resolution. That is a pattern, not a promise - and the acknowledged window is only ever the tail of the real one, since the clock starts when Meta posts, not when delivery degrades.
+The status feed was on time this round
+We track this because it broke badly once. During the July 16 Ads Delivery outage, Meta's dashboard carried the incident at 09:40 UTC while its RSS feed did not publish the entry until roughly 11:11 UTC - a 91-minute hole that covered most of a two-hour outage, and that every RSS-based monitor fell straight into.
+Dashboard
+Incident post stamped 20:33:17 UTC.
+RSS feed
+Entry stamped 20:33:17 UTC. Same second.
+Today the two sources agreed exactly. That is worth saying out loud: Meta's publishing pipeline is capable of being instant, which makes the July gap look like a fault rather than a design. We stopped depending on the answer either way - AdStatus has polled Meta's dashboard data source alongside the RSS feeds since July, so alerts fire on whichever source moves first.
+4:33 PM ET is the expensive version of this
+Meta's last two delivery incidents landed while North America was asleep. This one did not.
+Region Local time at onset Exposure
+US East 4:33 PM Afternoon delivery in full flight, and the run-up to evening peak
+US West 1:33 PM Post-lunch afternoon - teams at their desks, budgets pacing hard
+UK 9:33 PM Evening - lower volume, but evening retail is not nothing
+Central Europe 10:33 PM Late evening - tail of the day
+The upside of a business-hours incident is that you can see it happening. The downside is that it is happening to your best hours. If you run US traffic and your afternoon looks soft today, you now have a timestamp to put next to it.
+Meta's quiet September just ended
+Six days ago we published our September 1-15 reliability report. Nine incidents across Google, Microsoft, Amazon, Shopify and OpenAI. Meta logged zero - its last entry before that was August 21.
+We flagged that silence rather than celebrating it, for a specific reason. On September 15, 2025, Meta logged an Ads Delivery outage. It turned out to be the first of eleven incidents over the following eight weeks - the pre-BFCM run that made Q4 2025 the worst stretch of Meta reliability in our records.
+Year First late-September delivery incident What followed
+2025 Sep 15 - Ads Delivery 10 more incidents through Nov 10, mostly Ads Delivery
+2026 Sep 22 - Ads Delivery (this one) Unknown - this is day one
+One incident is not a cluster, and we are not going to pretend otherwise. But it is the same surface, at the same point in the calendar, heading into the same peak season - and it arrives after three weeks in which Meta's status page said nothing while the rest of the industry logged nine problems. Worth watching over the next fortnight rather than filing and forgetting.
+For what a bad Meta peak season actually looks like from the advertiser's seat, see our BFCM 2025 breakdown.
+What to do right now
+1
+Do not restructure anything. This is the one that costs real money. Soft delivery during a platform incident looks exactly like soft delivery from a bad audience or a tired creative, and the instinct is to start editing. Every budget change, bid change or creative swap you make in this window risks a learning reset you will not be able to attribute later - and the platform issue will resolve on its own.
+2
+Screenshot the hourly view now. In Ads Manager, break spend and impressions down by hour from roughly 3:30 PM ET onward and capture it. Live evidence is the kind you cannot go back for, and it is what any later credit conversation will turn on.
+3
+Watch for the catch-up spike after recovery. The classic delivery-incident signature is a suppressed hour or two followed by aggressive pacing to make up the daily budget. The dip is the platform's fault; the spike lands on your card. If you have thin margins on a campaign, that is the moment to be watching it.
+4
+Hold today's numbers before you report them. Delivery disruptions routinely come with attribution gaps. Cross-check this afternoon's conversions against your own backend before anyone draws a conclusion from a September 22 CPA.
+5
+Tell the client before they tell you. A two-line note with the incident timestamp and the metastatus link, sent while it is happening, is worth more than a perfect explanation tomorrow.
+On the budget mechanics specifically - how overspend accumulates during delivery incidents and why refund requests usually fail - see our March 16 incident analysis.
+Know at 4:33, not at 6
+The gap that costs you money is not the outage. It is the ninety minutes you spend diagnosing your own account before you think to check a status page. Ad Status Monitor watches Meta's dashboard and its RSS feeds together and posts the incident into your Slack or Teams channel the moment either one moves.
+Meta, Google, Microsoft, Pinterest, Amazon, Shopify, ChatGPT and Claude
+5-minute checks, with the resolution posted back into the same thread
+7-day free trial, $10/month after, cancel anytime
+Add to Slack
+Sources
+Meta Status - Ads Manager dashboard
+Meta Ads Manager RSS feed
+AdStatus: September 2026 Platform Reliability Report (Sep 1-15)
+AdStatus: July 16, 2026 Ads Delivery Outage & the 90-minute RSS lag
+AdStatus: March 16, 2026 Ads Delivery Outage & Budget Risk
+Back to Blog
+Check Live Meta Status
+Ad Status
+Real-time monitoring and instant alerts for advertising platform outages.
+Add to Slack
+Platform Status
+Meta Ads Status
+Google Ads Status
+Microsoft Advertising
+Pinterest Ads Status
+Amazon Ads Status
+Shopify Status
+TikTok Ads Status
+LinkedIn Ads Status
+Snapchat Ads Status
+X Ads Status
+Apple Search Ads
+Resources
+Meta Ads Guide
+Platform Monitoring
+Intelligence Hub
+Operations Hub
+Meta Outage History
+Google Outage History
+Reliability Comparison
+Blog
+Podcast
+Company
+All Platforms
+ChatGPT Status
+Claude Status
+Slack Integration
+Pricing
+About Us
+Contact & Support
+Privacy Policy
+Terms of Service
+© 2025 Ad Status Monitor. All rights reserved.
+Need help? support@adstatus.appFacebook account take over & crypto scam
+Not Applicable
+N/A
+2 days
+Saturday, October 3, 2026 at 4:41 PM
+You replied
+meta ad exfiltration sept 2026
+AI Mode
+All
+Images
+News
+Videos
+Shopping
+Forums
+Short videos
+Books
+Web
+Maps
+Flights
+Finance
+Search tools
+Feedback
+Did you mean: meta ad exfiltration sep 2026
+AI Overview
+In September 2026, the primary focus regarding data exfiltration, privacy, and security incidents surrounding Meta centers on Meta Muse (Meta's personal AI agent launched on September 8, 2026) rather than a direct ad-data exfiltration event.
+TechCrunch
+1. The Meta Muse iMessage Controversy (Late September 2026)
+The Allegations: In late September 2026, Inc. columnist Jason Aten reported that Meta's Muse AI app for Mac synced roughly 187,000 lines from his local Apple Messages (iMessage) database, despite him explicitly declining permissions for Messages and keeping Full Disk Access disabled.
+AI Weekly
++1
+Meta’s Response: Meta executives (including VP of Communications Andy Stone and David Singleton) strongly denied that Muse bypassed user permissions. They stated that the Messages integration is strictly opt-in, requires explicit system settings, and claimed Muse gave an inaccurate explanation (referencing notification streams instead of the full connector state) due to an internal reporting confusion.
+TechCrunch
++1
+2. The Muse macOS Zero-Day Vulnerability (September 21–22, 2026)
+The Vulnerability: Security researcher Patrick Wardle disclosed a zero-day vulnerability in Meta's Muse macOS application (endo_voyager_dictation_endpoint).
+The Mechanism: An unprivileged local process or script running on a Mac could modify an undocumented configuration setting to redirect Muse's cloud dictation traffic to an attacker-controlled endpoint.
+Ars Technica
+The Impact & Fix: This could let attackers capture voice prompts, inject instructions, and steal Muse authentication tokens to abuse delegated access. Meta issued a hotfix within roughly 16 hours of public disclosure, classifying real-world exploitation risk as low because it required prior local code execution access.
+Lineaje
++1
+3. Other September 2026 Meta Ad & Privacy Changes
+Threads Ads Separation: Starting around September 21, 2026, Meta updated its Business Help Center guidelines so that matching Threads and Instagram usernames are no longer mandatory to run Threads ads.
+Ads Uploader
+Off-Platform Opt-Out Retirement: Meta's rollout of the retirement of the "Your activity off Meta technologies" setting continued, replacing it with an expanded "Activity from other businesses" control that governs personalization rather than stopping data collection via Pixel/CAPI.
+Digital Applied
+Would you like more details on Meta Muse security architecture or recent policy updates affecting Meta Ads?
+Dive deeper in AI Mode
+Show more
+Ads Uploader
+https://adsuploader.com
+Meta Ads Updates (September 2026): What's Changing and What to Do
+3 days ago — Every Meta Ads change that affects your campaigns, updated twice a month. September opened at Creator Week, where the Creator Marketing Hub ...
+Missing: exfiltration ‎| Show results with: exfiltration
+MediaPost
+https://www.mediapost.com
+Meta Pushes Court To Toss Scam Ads Suit
+Sep 23, 2026 — Meta is pressing a federal appellate court to shut down a lawsuit by Facebook users who say they lost money after responding to fake ads on the ...
+The Hacker News
+https://thehackernews.com
+Why "Shady AI" is Security's Next Big Governance Problem
+Aug 20, 2026 — In March 2026, an internal AI agent at Meta triggered a “Sev 1” incident after sensitive company and user data was exposed to employees who ...
+AdMakeAI
+https://admakeai.com
+Meta Ads Updates: September 2026 Changelog for Media Buyers
+Every Meta ads change from August 8 to August 31, 2026: placement exclusions leaving ad sets with bids floored at minus 90 percent, the MCP permissions ...
+Missing: exfiltration ‎| Show results with: exfiltration
+Videos
+New Facebook Ads Features & Changes (September 2026)
+YouTube · Dr. Matt Shiver
+Jun 30, 2026
+24:20
+When to Turn Facebook Ads Off in 2026 (stupid simple guide)
+YouTube · Nick Theriot
+Aug 7, 2026
+8:30
+3 Major Meta Ads Updates to Watch in 2026
+YouTube · Apurv Singh
+1 month ago
+13:59
+Sponsored result
+Meta
+https://www.facebook.com
+Official Website
+Advertising with Meta Ads — Reach likely customers with your products, features, and services in the best ad formats. Explore creative options and ad formats across Meta that fit your business needs best. Target The Right Audience. Generate Leads. Promote your App. Build Brand Awareness. Grow Online Sales Today.
+Meta Advantage+
+Meta Ads Manager
+Business Help Center
+Manage Your Ads on Meta
+Guide to Facebook Advertising
+Creative Ads Guide
+Get Started with Meta Ads
+Generate Leads
+People also ask
+What are the key changes in Meta's ad policy for 2026?
+Is Facebook losing users in 2026?
+What is happening with meta ads?
+What are the key changes in Meta Ads' algorithm update in 2026?
+Common Thread Collective
+https://commonthreadco.com
+Every Meta Ads Change in 2026 (Updated Weekly)
+Jul 21, 2026 — Meta announced it is removing the ability for advertisers to exclude individual ad placements and entire platforms from their ad sets.
+Missing: exfiltration ‎| Show results with: exfiltration
+Digital Applied
+https://www.digitalapplied.com
+Meta Drops the Off-Platform Data Opt-Out: What Changes
+Jul 5, 2026 — Meta is retiring the off-Meta-activity opt-out, rolling out US-first in July 2026. The replacement limits data use, not collection
+Saturday, October 3, 2026 at 4:41 PM
+You replied
+Yes that last message was appsketisers after you sold them my lead ans they harassed me for two months all you fault. All these unknownwn cals people get its from platforms lieing and hijacking data when they can they they just stay quiet. But I see your fixing my bug again, I also learned youve never gave me a tad if credit at all, as well as youve been frmorsure using my reports for 2 months like Patrick weddle after I mentioned release. Instamead if correct and cure its lets push and progress..well im no a dang beg bounty, bum, mooch or any such and put time, thaught, and days in to my reports as well as any trimming to models that may help just compose to help with terminology. I also seen were youre getting sued for cryptoscams which was said be no big deal. You keep string this along while holding tight and pulling hard and nor giving any push back.. I mean is there a logical reason for all this? If not id say your intelligence and computers is failing from the corruption contridictive code and prompts to be good but do nad and do bad but alway be good..#fail
+Wednesday, September 30, 2026 at 5:40 PM
+You replied
+Corey,
+Thank you again for giving me the time today to explain things. As discussed, your lead was generated from Meta (Facebook/Instagram). It appears the lead was generated on December 4th at 8:38 AM EST. I've included screenshots below: one of the lead form ID, which can serve as a record for both our company and Meta, and the ad that was clicked to fill out the form.
+I understand your data is important to you, and I can relate
+Wednesday, September 30, 2026 at 5:30 PM
+You replied
+Ads Audience
+up to
+$30k*
+BOUNTY EXAMPLE
+PAYOUT
+Being able to leak multiple PII on behalf of any user (email, phone number, state, age, ZIP code, gender, etc. ) using Ads Audience
+Wednesday, September 30, 2026 at 5:26 PM
+Our reply
+Hi,
+Thank you for reaching out! We've received your report. Your report number is 29028756110079689. Please give us reasonable time to review this submission before disclosing any information about this report. Meta reserves the right to publish your report. For additional information, including the scope, common false positives, and conditions for closing reports as invalid, visit our website: https://bugbounty.meta.com/
+Note that if you're writing to us in a language other than English, we'll only be able to respond in English at this time.
+Thanks,
+Meta Security
+Your reply
+
+
+
+
+
+
+Wednesday, September 30, 2026 at 5:26 PM
+What you submitted
+Title
+Zero click ad pii extraction facebook stories
+Description/Impact
+DO NOT ALTER BELOW THIS LINE>>>>>>>>>
+
+>AUTHOR @C.GUSTIN=allrightsreserved+NOCOPY
+
+>IN-SCOPE: Yes under release unauthorized pii scope within program rules & terms
+
+>Site:www.facebook.com
+
+>Cvss 10.0/10.0 critcal information disclosure
+
+>Non-agent composed
+
+>Ad Names: Vandesta, & comprehend health>note both are organizations for scrapeing data at a high rate for pii and medical information
+
+>09/29/2026 9:51pm
+
+>User Interaction Needed: None zero click exploit
+
+>There is a critical vulnerability within the story feature on facebook. Upon viewing stories they alter every so often to a different users posted story. When viewing the stories there are ads being injected into the stories that upon execution autofill and extract users data.
+
+>There is no interaction needed or necessary on the victim's behalf for the malicious act to occur. The act is set into motion upon the users feed filtering the corrupted story, and the user landing upon that payload embeded to extract the data.
+
+>This is not the first instance as ive had security issues with meta and googles crawlers and respecting boundries and ingesting unauthorized data and code.
+
+>In the recent months there's been a few of my reports used and shadow fixed with my submission. While doing such other individuals name have replaced mine or no credits been given .
+> Then I had I informed meta of the red hat compromise and groups on facebook in which it was fixed again behind closed doors..
+> The mishandled report submission is a issue cause if those reports wouldn't been made cause the reporter stopped afted treatment theyd still be waiting to be found..or theyd be getting used to attack the system.
+
+>Its against the law to sell user data off as leads without consent .
+
+>Conversion amd trade secret misappropriation is not a profession manner
+
+What is the exact security or privacy risk to Meta or its users from your finding?
+Impact*
+***This have a critical impact to any user participating within meta and facebooks enviorment. ***
+
+>Employees=if viewing the story feature and the employee ends up on a ad that executes the extraction process them any credentials,secrets, company information could be harvested like telemetry
+
+>User= Any user that ends up on a malicious induced injected add that winds up on a had has a chance of any pii in facebooks or metas knowledge graph being extracted and compromised highly.
+>Bank accounts could be accessed with enough information, loans could be applied for, accounts could be drained to nothing over a simple multiple reported threat with in feeds.
+> Facebook has a right to protect users data including mine not to ingest and slop it down. Some of the best partners are the relationships you're destroying over illogical push to grow.
+Repro Steps
+>User= Any user that ends up on a malicious induced injected add that winds up on a had has a chance of any pii in facebooks or metas knowledge graph being extracted and compromised highly.
+>Bank accounts could be accesse
